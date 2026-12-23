@@ -319,6 +319,12 @@ form small{font-size:var(--s-small)}
 }
 
 /* footer: the mark built from blocks */
+.rr{margin:22px 0 0;font-size:max(15px,var(--s-small));line-height:1.45}
+.rr a{color:inherit;text-decoration:none;display:inline-block;padding:6px 0}
+.rr b{color:#ff5a4d;font-weight:600;white-space:nowrap}
+.rr svg{margin-left:6px;vertical-align:-2px;color:#ff5a4d;transition:transform .22s}
+.rr a:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+@media(prefers-reduced-motion:no-preference){.rr a:is(:hover,:focus-visible) svg{transform:translate(3px,-3px)}}
 .ft{padding:var(--gap) var(--m) 32px}
 .built{display:flex;align-items:flex-end;gap:4px;height:34svh;min-height:220px}
 .built span{flex:1;display:flex;align-items:flex-end;justify-content:center;font-weight:600;font-size:clamp(5rem,16vw,18rem);line-height:.78;letter-spacing:-.04em;color:var(--bg);overflow:hidden;padding-bottom:.04em}
@@ -335,7 +341,7 @@ form small{font-size:var(--s-small)}
 .fcols .ct p{color:var(--muted);font-size:var(--s-small)}
 .fcols .ct a.av{font-size:var(--s-small);font-weight:400;color:var(--muted);padding:6px 0}
 .last{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:64px;color:var(--muted);font-size:var(--s-small)}
-.last .btn{min-height:44px;font-size:var(--s-small)}
+.last{flex-wrap:wrap}.last .btn{min-height:44px;font-size:var(--s-small);white-space:nowrap}
 @media (max-width:760px){
   .built{height:22svh;min-height:150px}
   .built span{font-size:19vw}
@@ -570,6 +576,7 @@ form small{font-size:var(--s-small)}
     </div>
   </div>
   <div class="last"><span>© 2026 Сухо. ИП Градов Кирилл Андреевич, ИНН 771874647502</span><a class="btn" href="#zayavka">Вызвать на осмотр</a></div>
+  <p class="rr"><a href="https://redritmo.com/?utm_source=client_site&amp;utm_medium=badge&amp;utm_campaign=suhopodval" target="_blank" rel="noopener">Нравится этот сайт? Создадим и ваш — <b>RedRitmo</b><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
 </footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Фото объекта"><img alt=""><button type="button" aria-label="Закрыть">×</button></div>
